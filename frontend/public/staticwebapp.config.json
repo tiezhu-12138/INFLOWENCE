@@ -1,0 +1,14 @@
+{
+  "navigationFallback": {
+    "rewrite": "/index.html",
+    "exclude": [
+      "/assets/*",
+      "/bentoImages/*",
+      "/emojis/*",
+      "/icons/*",
+      "/media/*",
+      "/memes/*",
+      "/favicon.ico"
+    ]
+  }
+}

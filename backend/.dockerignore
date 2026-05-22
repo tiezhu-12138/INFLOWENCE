@@ -1,0 +1,45 @@
+# General ignores
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environment
+env/
+venv/
+.venv/
+.env
+
+# IDE specific
+.vscode/
+.idea/
+
+# Test files
+*.test.py
+pytest.ini
+.pytest_cache/
+
+# Local data / downloaded files that should be handled by Dockerfile RUN steps
+# Add meme_images here to prevent local version from overwriting the one
+# created by the Kaggle download in the Dockerfile.
+/meme_images/
+
+# Sensitive or large files
+kaggle.json
+*.log
+*.sqlite3
+*.db
+node_modules/
+
+# Version control
+.git
+.gitignore
+
+# OS files
+.DS_Store
+
+# Python
+*.py[cod]
+*$py.class
+*.so

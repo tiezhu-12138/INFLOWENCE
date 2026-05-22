@@ -1,0 +1,71 @@
+@import './base.css';
+
+body {
+  background-color: rgb(254, 251, 244);
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+#app {
+  width: 100%;
+  margin: 0 auto;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Remove green highlight from links */
+a,
+.green {
+  text-decoration: none;
+  color: inherit;
+  transition: 0.4s;
+  padding: 3px;
+}
+
+/* Remove green background hover effect */
+@media (hover: hover) {
+  a:hover {
+    background-color: transparent;
+  }
+}
+
+/* Global fix for green text on hover */
+h3:hover, 
+.journey-card:hover h3,
+.journey-card:hover .card-text h3,
+.journey-link:hover .card-text h3,
+.journey-section h3:hover,
+.card-text h3:hover,
+*:hover h3 {
+  color: inherit !important;
+}
+
+/* Remove specific green hover effect */
+*:hover *[style*="color: #1E6A42"] {
+  color: inherit !important;
+}
+
+@media (min-width: 1024px) {
+  body {
+    display: flex;
+    place-items: center;
+  }
+
+  #app {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 0 2rem;
+  }
+}
